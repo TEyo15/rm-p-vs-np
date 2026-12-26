@@ -53,13 +53,13 @@ and then scans every declaration of the project for `sorryAx` and `Classical.cho
 
 ## Papers
 
-- T. Eyo, *P ≠ NP and NP ≠ coNP from Axioms 7 and 9 of Relational Mathematics at Polynomial Cost*, doi:10.5281/zenodo.TBD-PNP
-- T. Eyo, *P versus NP and ZF: the case for undecidability*, doi:10.5281/zenodo.TBD-UND
-- T. Eyo, *Relative unprovability of P ≠ NP in ZF: what the hypothesis must do*, doi:10.5281/zenodo.TBD-REL
+- T. Eyo, *P ≠ NP and NP ≠ coNP from Axioms 7 and 9 of Relational Mathematics at Polynomial Cost*, doi:10.5281/zenodo.25585898
+- T. Eyo, *P versus NP and ZF: the case for undecidability*, doi:10.5281/zenodo.25592659
+- T. Eyo, *Relative unprovability of P ≠ NP in ZF: what the hypothesis must do*, doi:10.5281/zenodo.25592750
 
 ## How to cite
 
-T. Eyo, *rm-p-vs-np: Lean 4 formalization for the P versus NP papers in Relational Mathematics*, 2026, doi:10.5281/zenodo.TBD-CODE-PNP
+T. Eyo, *rm-p-vs-np: Lean 4 formalization for the P versus NP papers in Relational Mathematics*, 2026, doi:10.5281/zenodo.25585743
 
 ## Licence
 
